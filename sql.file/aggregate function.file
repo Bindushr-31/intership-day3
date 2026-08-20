@@ -1,0 +1,5 @@
+COUNT() – counts the number of rows.
+SUM() – calculates the total of numeric values.
+AVG() – calculates the average value.
+MAX() – finds the highest value.
+MIN() – finds the lowest value.
